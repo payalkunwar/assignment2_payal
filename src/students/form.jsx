@@ -1,25 +1,3 @@
-// import React from "react"
-
-// function Form({isSubmitted}){
-//     return(
-//         <div>
-//             <h1>Student Form</h1>
-//             <input type="text" placeholder="Name"></input>
-//             <br></br>
-//             <br></br>
-//             <input type="number" placeholder="age"></input>
-//             <br></br>
-//             <br></br>
-//             <input type="text" placeholder="Course"></input>
-//             <br></br>
-//             <br></br>
-//             <button>Submit</button>
-//             {isSubmitted ? <p>You are logged in.</p> : <p>No data</p>}
-//         </div>
-//     )
-// }
-
-// export default Form
 
 import React, { useState } from "react";
 
